@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="/critic. Tells you how to make it better">
+  <rect width="1280" height="360" rx="20" fill="#1c1a17"/>
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+    <text x="72" y="172" font-family="Consolas, Menlo, monospace" font-size="104" font-weight="700" fill="#fff6e6">/critic</text>
+    <text x="76" y="236" font-size="34" fill="#fff6e6">Tells you what's weak</text>
+    <text x="76" y="282" font-size="34" fill="#ff8a5c">and how to make it better</text>
+    <g font-size="25">
+      <rect x="720" y="62" width="488" height="104" rx="12" fill="#2b2824"/>
+      <text x="748" y="104" fill="#b5aa9a">Before</text>
+      <text x="748" y="140" fill="#b5aa9a" text-decoration="line-through">Today we will learn why…</text>
+      <rect x="720" y="186" width="488" height="112" rx="12" fill="#fff6e6"/>
+      <text x="748" y="230" fill="#b8431a" font-weight="700">Better</text>
+      <text x="748" y="268" fill="#1c1a17">The sky is lying to you</text>
+    </g>
+  </g>
+</svg>
